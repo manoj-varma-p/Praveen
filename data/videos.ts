@@ -143,4 +143,11 @@ export const videos: VideoItem[] = [
     description: "Lyrical video edit featuring kinetic typography, visual pacing, and motion design.",
     tools: ["Premiere Pro", "After Effects"],
   },
+  {
+    id: "UuUhxNQwoNU",
+    title: "Before & After Long Video Edit",
+    category: "Reel",
+    description: "Before-and-after transformation edit showcasing color grading, pacing, and motion polish.",
+    tools: ["Premiere Pro", "After Effects"],
+  },
 ];
